@@ -6,6 +6,7 @@ Language / Sprache: [English](README.en.md) | [Deutsch](README.md)
 
 [![Add the add-on repository](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FXander2980%2Fjkbms-rs485-addon)
 
+[![Release](https://img.shields.io/github/v/release/Xander2980/jkbms-rs485-addon?logo=github)](https://github.com/Xander2980/jkbms-rs485-addon/releases)
 ![Home Assistant ≥ 2025.10.1](https://img.shields.io/badge/Home_Assistant_%E2%89%A5-2025.10.1-41BDF5?logo=homeassistant&logoColor=white)
 [![License PolyForm NC](https://img.shields.io/badge/license-PolyForm_NC-blue)](LICENSE)
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-1e90ff)](https://deepwiki.com/Xander2980/jkbms-rs485-addon)
