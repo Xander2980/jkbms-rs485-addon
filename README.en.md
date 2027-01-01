@@ -158,6 +158,16 @@ Details: [CHANGELOG.md](CHANGELOG.md). Tests: `node --test tests/*.cjs` (CI: *Fo
 
 ---
 
+## Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| No values | Check `jkbms_path` or `gateway_ip_port`, `jkbms_count` and the operating mode (`bms_broadcasting`), then enable `communication_debug` and read the log |
+| USB adapter shows up as `ttyACM0` | Use an FTDI, CH340 or CP2102 adapter |
+| Conflict with the upstream add-on | Stop the upstream add-on, both use the same MQTT ids |
+| Dashboard password unknown | If `editor_password` is empty, the password is printed in the add-on log at start |
+| Dashboard **JK-BMS** missing | Set `create_dashboard: true`, install the card and wait two minutes |
+
 ## Safety
 
 The add-on is for monitoring and automation. It must **not** be the only safety layer of a battery

@@ -156,6 +156,16 @@ Details: [CHANGELOG.md](CHANGELOG.md). Tests: `node --test tests/*.cjs` (CI: *Fo
 
 ---
 
+## Fehlerhilfe
+
+| Problem | Lösung |
+|---|---|
+| Keine Werte | `jkbms_path` bzw. `gateway_ip_port`, `jkbms_count` und die Betriebsart (`bms_broadcasting`) prüfen, dann `communication_debug` einschalten und das Log lesen |
+| USB-Adapter erscheint als `ttyACM0` | Adapter mit FTDI, CH340 oder CP2102 verwenden |
+| Konflikt mit dem Original-Add-on | Original stoppen, beide nutzen dieselben MQTT-IDs |
+| Dashboard-Passwort unbekannt | Ist `editor_password` leer, steht das Passwort beim Start im Add-on-Log |
+| Dashboard **JK-BMS** fehlt | `create_dashboard: true` setzen, Karte installieren und zwei Minuten warten |
+
 ## Sicherheit
 
 Das Add-on dient zur Überwachung und Automatisierung. Es darf **nicht** die einzige Schutzebene einer
