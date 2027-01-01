@@ -36,6 +36,12 @@ Unofficial project, not affiliated with JK-BMS or SmartPhoton.
 
 ---
 
+## Requirements
+
+- Home Assistant 2025.10.1 or newer with add-on support (aarch64 or amd64)
+- MQTT broker (e.g. the Mosquitto add-on)
+- JK-BMS connected via RS485, CAN or a TCP/IP gateway
+
 ## Installation
 
 Open directly in Home Assistant:
@@ -193,3 +199,7 @@ free for private, non-commercial use. This fork contains no Premium components.
 ## Support
 
 [![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/xander29)
+
+## Tests
+
+    node --test tests/*.cjs
